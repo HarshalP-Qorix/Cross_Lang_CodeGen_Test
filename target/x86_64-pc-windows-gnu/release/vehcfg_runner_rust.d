@@ -1,0 +1,1 @@
+D:\Work\029_Hackathon\AI_Input\02_Code\crosslang-config-harness\target\x86_64-pc-windows-gnu\release\vehcfg_runner_rust.exe: D:\Work\029_Hackathon\AI_Input\02_Code\crosslang-config-harness\runners\rust\src\main.rs D:\Work\029_Hackathon\AI_Input\02_Code\crosslang-config-harness\runners\rust\src\vehicle_config.rs

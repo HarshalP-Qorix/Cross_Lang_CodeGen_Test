@@ -1,0 +1,8 @@
+
+[package]
+name = "vehcfg_runner_rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# (No test-specific deps required for the generated file; runner uses standard fmt)

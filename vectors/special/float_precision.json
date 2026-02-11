@@ -1,0 +1,15 @@
+{
+  "variantId": "ST_X1",
+  "speedLimiter": 180,
+  "camera": {
+    "fx": 0.3333333333333333,
+    "fy": 0.6666666666666666,
+    "cx": 640.0,
+    "cy": 360.0
+  },
+  "features": {
+    "sportMode": true,
+    "laneAssist": true,
+    "autoPark": false
+  }
+}

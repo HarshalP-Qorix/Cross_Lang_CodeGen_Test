@@ -1,0 +1,12 @@
+{
+  "variantId": "ST_X1",
+  "camera": {
+    "fx": 1,
+    "fy": 1,
+    "cx": 0,
+    "cy": 0
+  },
+  "features": {
+    "sportMode": true
+  }
+}
